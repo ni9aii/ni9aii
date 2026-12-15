@@ -1,45 +1,54 @@
 ![ni9aii](https://img.shields.io/badge/ni9aii-black?style=for-the-badge&logo=github&logoColor=white&label=github%20profile)
 
-### Rust · C · Shell · Kotlin 
-
-#### Systems / Network dev focused on FOSS /  Circumvention / Decentralized software projects.
+### Network/Edge Infrastructure Engineer — Linux, networking, automation
+Systems background in Rust/C/embedded: comfortable from network policy down to the PCB.
 
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ni9aii&show_icons=true&theme=gruvbox&hide_rank=true&include_all_commits=true)](https://github.com/ni9aii)
 
 ---
 
-### Featured Projects
+#### Infrastructure & Operations
+
+- Multi-host Linux fleet (EU datacenters): Ansible control plane, centralized monitoring (Grafana/Zabbix/Beszel), automated backups, nftables firewalling, WireGuard access network
+- Self-hosted collaboration platform (~10 users): Nextcloud suite — mail, cloud storage, task tracker, internal messaging; production since Aug 2026
+
+---
+
+#### Featured Projects
+
+**Infrastructure & Networking**
 
 | Project | Description |
 |---------|-------------|
-| [piko-upload](https://github.com/ni9aii/piko-upload) | USB-CDC tool for loading audio samples to pikocore (auto-converts MP3/FLAC/OGG) |
-| [zapret2-tui](https://github.com/ni9aii/zapret2-tui) | TUI for DPI bypass on Linux (ratatui, nftables, pkexec) |
-| [fresnel-beacon](https://github.com/ni9aii/fresnel-beacon) | ESP32-S3 lighthouse lamp with Fresnel lens and WS2812B LED matrix |
-| [AutoDev](https://github.com/ni9aii/AutoDev) | Automated dev pipeline: review → plan → execute → verify → release |
-| [field-monitor](https://github.com/ni9aii/field-monitor) | Passive reachability monitoring from own servers (Rust, GPL3) |
+| [field-monitor](https://github.com/ni9aii/field-monitor) | Passive multi-endpoint reachability monitoring from own vantage points; supply-chain hygiene in CI: daily cargo audit, gitleaks, Renovate (Rust, GPL-3.0) |
+| [zapret2-tui](https://github.com/ni9aii/zapret2-tui) | Control interface for Linux traffic-filtering daemon — nftables/NFQUEUE, privilege separation via polkit/pkexec (Rust, ratatui) |
+
+**Developer Tooling**
+
+| [AutoDev](https://github.com/ni9aii/AutoDev) | Autonomous agent pipeline: review → plan → execute → verify → release |
+|---------|-------------|
+| [basalt](https://github.com/ni9aii/basalt) | TUI application to manage Obsidian notes from the terminal (Rust) |
+| [cavemem](https://github.com/ni9aii/cavemem) | Cross-agent persistent memory for coding assistants — local-first, compressed storage |
+
+**Embedded / Hardware**
+
+| [piko-upload](https://github.com/ni9aii/piko-upload) | USB-CDC tool for loading audio samples to pikocore, auto-format conversion (Rust) |
+|---------|-------------|
+| [fresnel-beacon](https://github.com/ni9aii/fresnel-beacon) | ESP32-S3 lighthouse with Fresnel lens and WS2812B LED matrix (C) |
 
 ---
 
-### Tech Stack
-
-![Rust](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=%23F74C00)
-![C](https://img.shields.io/badge/C-black?style=for-the-badge&logo=c&logoColor=%2300599D)
-![Kotlin](https://img.shields.io/badge/Kotlin-black?style=for-the-badge&logo=kotlin&logoColor=%237F52FF)
-![Qt](https://img.shields.io/badge/Qt-black?style=for-the-badge&logo=qt&logoColor=%2341CD52)
-![ESP-IDF](https://img.shields.io/badge/ESP--IDF-black?style=for-the-badge&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-black?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-black?style=for-the-badge&logo=docker&logoColor=%232496ED)
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=white)
+#### Tech Stack
 
 | Category | Technologies |
 |----------|-------------|
-| Languages | Rust, C, Kotlin |
-| Embedded | ESP32/ESP-IDF, STM32/libopencm3, FreeRTOS (WiFi, OTA, USB-CDC) |
-| Linux | nftables, systemd, WireGuard, TUI/ratatui, Qt/QML (Wayland shells) |
-| Networking | VPN (Hysteria2, VLESS, XTLS-Reality), VPS infrastructure |
-| Android | USB-serial, Jetpack Compose, Kotlin Multiplatform |
-| Tools | Git, CMake, Docker, GitHub Actions, clang-format |
+| Languages | Rust, C, Python, Kotlin |
+| Infra | Linux (Debian), Ansible, Docker, systemd, nftables/UFW, GitHub Actions |
+| Networking | WireGuard, VPS fleet ops, TCP/IP diagnostics, traffic filtering |
+| Monitoring | Grafana, Loki, Zabbix, Beszel |
+| Embedded | ESP32/ESP-IDF, STM32, FreeRTOS, CANopen, Modbus RTU |
+| Tools | Git, CMake, Qt/QML (Wayland), clang-format |
 
 ---
 
-CV available on request | Location: Belgrade, Serbia
+CV available on request · Belgrade, Serbia (residence permit) · open to remote contract work
