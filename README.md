@@ -20,19 +20,19 @@ Systems background in Rust/C/embedded: comfortable from network policy down to t
 
 | Project | Description |
 |---------|-------------|
-| [field-monitor](https://github.com/ni9aii/field-monitor) | Passive multi-endpoint reachability monitoring from own vantage points; supply-chain hygiene in CI: daily cargo audit, gitleaks, Renovate (Rust, GPL-3.0) |
 | [zapret2-tui](https://github.com/ni9aii/zapret2-tui) | Control interface for Linux traffic-filtering daemon — nftables/NFQUEUE, privilege separation via polkit/pkexec (Rust, ratatui) |
 
-**Developer Tooling**
+**Monitoring & Developer Tooling**
 
-| [AutoDev](https://github.com/ni9aii/AutoDev) | Autonomous agent pipeline: review → plan → execute → verify → release |
+| Project | Description |
 |---------|-------------|
-| [basalt](https://github.com/ni9aii/basalt) | TUI application to manage Obsidian notes from the terminal (Rust) |
-| [cavemem](https://github.com/ni9aii/cavemem) | Cross-agent persistent memory for coding assistants — local-first, compressed storage |
+| [field-monitor](https://github.com/ni9aii/field-monitor) | Passive multi-endpoint reachability monitoring from own vantage points; supply-chain hygiene in CI: daily cargo audit, gitleaks, Renovate (Rust, GPL-3.0) |
+| [AutoDev](https://github.com/ni9aii/AutoDev) | Autonomous agent pipeline: review → plan → execute → verify → release |
+| [piko-upload](https://github.com/ni9aii/piko-upload) | USB-CDC tool for loading audio samples to pikocore, auto-format conversion (Rust) |
 
 **Embedded / Hardware**
 
-| [piko-upload](https://github.com/ni9aii/piko-upload) | USB-CDC tool for loading audio samples to pikocore, auto-format conversion (Rust) |
+| Project | Description |
 |---------|-------------|
 | [fresnel-beacon](https://github.com/ni9aii/fresnel-beacon) | ESP32-S3 lighthouse with Fresnel lens and WS2812B LED matrix (C) |
 
